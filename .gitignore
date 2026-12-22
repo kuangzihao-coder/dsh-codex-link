@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Upgrade backups
+.codex-link-pre-*
+
+# Runtime credentials and state — never publish
+auth.json
+.env
+.env.*
+*.pem
+*.key
+accounts.json
+sessions.json
+runtime-overrides.json
+*.db
+*.sqlite
+*.sqlite3
+.codex/
+credentials.yaml
+.dsh/
+
+# Logs and OS files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

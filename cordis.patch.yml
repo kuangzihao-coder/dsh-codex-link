@@ -1,0 +1,9 @@
+# dsh-codex-link bundle patch — registers the Codex CLI (codex app-server) provider.
+# Installs cleanly alongside dsh-ccgui and dsh-agy-link without conflicts.
+- insert:
+    - id: codex-link
+      name: 'dsh-codex-link'
+      config:
+        enabled: !!js "process.env.DSH_CODEX_ENABLED ?? 'true'"
+        codexBin: !!js "process.env.DSH_CODEX_BIN ?? ''"
+        codexHome: !!js "process.env.DSH_CODEX_HOME ?? ''"
